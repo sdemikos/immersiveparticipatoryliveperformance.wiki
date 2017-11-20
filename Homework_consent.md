@@ -1,6 +1,2 @@
 Welcome to the immersiveparticipatoryliveperformance wiki!
-Imprint 1.png
-Imprint 2-01.png
-Imprint 2-02.png
-Imprint 2-03.png
-Imprint 3.png
+![](https://drive.google.com/drive/folders/1bMNyLWXCm5nHNXxl6FpZy1W0sGbUoCs5?usp=sharing)
